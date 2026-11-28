@@ -1,0 +1,23 @@
+{
+  "identifier": "",
+  "title": "",
+  "authors": [],
+  "year": 2026,
+  "venue_or_status": "",
+  "source_url": "",
+  "accessed_on": "",
+  "version": "",
+  "relevance": "",
+  "core_claim": "",
+  "method": "",
+  "key_results": "",
+  "author_limitations": "",
+  "researcher_critique": "",
+  "evidence": [
+    {"supports": "core_claim", "location": "", "quote": ""},
+    {"supports": "method", "location": "", "quote": ""},
+    {"supports": "key_results", "location": "", "quote": ""},
+    {"supports": "author_limitations", "location": "", "quote": ""}
+  ],
+  "verification_status": "unverified"
+}
